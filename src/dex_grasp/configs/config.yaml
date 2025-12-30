@@ -1,0 +1,37 @@
+/auto_grasp_node:
+  ros__parameters:
+    srv_percep: "/pointcloud_capture"      # 感知触发服务
+    topic_grasp: "/grasp_bridge/grasp_data" # 抓取数据广播话题
+    srv_arm: "/grasp_move_service"         # 机械臂规划执行服务
+    srv_grip: "/grasp_gripper_service"     # 夹爪控制服务
+
+    # 机械臂基座坐标系
+    frame_base: "base_link"
+    # 相机光心坐标系
+    frame_cam: "camera_color_optical_frame"
+
+    # 待机/观测点：机械臂移动到此位置进行拍照推理
+    pose_wait: [-0.447, 0.108, 0.642, 0.065, 0.977, 0.001, -0.204]
+    
+    # 放置/丢弃点：抓取成功后移动到此位置释放物体
+    pose_drop: [-0.318, 0.561, 0.500, 0.930, 0.368, 0.010, 0.002]
+
+    # 法兰到指尖的长度 (米)
+    dist_tcp_offset: 0.25
+
+    # 手动偏移校准 (米)
+    manual_offset_x: -0.04
+    manual_offset_y: 0.02
+    manual_offset_z: -0.015
+
+    # 接近距离: 从抓取点沿Z轴反方向回退的距离 (米)
+    dist_approach: 0.10
+    
+    # 抬起高度: 闭合夹爪后向上抬起的距离 (米)
+    dist_lift: 0.15
+
+    # 控制指令的最大张开值
+    val_grip_open: 0.0
+
+    # 夹爪宽度 (米)
+    max_gripper_width: 0.22

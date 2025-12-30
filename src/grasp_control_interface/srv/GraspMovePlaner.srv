@@ -1,0 +1,5 @@
+geometry_msgs/Pose target_pose   # 目标位姿
+int32 mode                       # 模式: 0=Plan Only, 1=Execute Only, 2=Plan & Execute
+---
+bool success                     # 是否成功
+string message                   # 状态信息

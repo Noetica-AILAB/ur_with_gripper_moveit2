@@ -1,0 +1,4 @@
+float64 target_value  # 目标开合大小  0-1
+---
+bool success          # 执行结果
+string message        # 反馈信息

@@ -1,0 +1,25 @@
+/graspness_bridge:
+  ros__parameters:
+    # 订阅的原始点云话题
+    raw_pointcloud_topic: "/camera/camera/depth/color/points"
+    
+    # ZMQ 通信地址(IPC 方式)
+    zmq_addr: "ipc:///tmp/graspnet_service"
+    
+    # 工作区掩码文件路径
+    mask_path: "/home/ender/ur_with_gripper_moveit2/src/graspness_bridge/configs/workspace_mask.npy"
+    
+    # 点云采样数量
+    points_nums: 15000
+    
+    # ZMQ 接收超时时间
+    zmq_timeout: 5000 # ms
+    
+    # 是否可视化
+    display_markers: True
+    
+    # 可视化发布话题
+    vis_topic: "/grasp_bridge/grasp_view"
+    
+    # 抓取位姿坐标系
+    marker_frame: "camera_depth_optical_frame"

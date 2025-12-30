@@ -1,0 +1,160 @@
+# This config file is used by ros2_control
+controller_manager:
+  ros__parameters:
+    update_rate: 500  # Hz
+
+    scaled_joint_trajectory_controller:
+      type: ur_controllers/ScaledJointTrajectoryController
+
+
+    io_and_status_controller:
+      type: ur_controllers/GPIOController
+
+
+    speed_scaling_state_broadcaster:
+      type: ur_controllers/SpeedScalingStateBroadcaster
+
+
+    force_torque_sensor_broadcaster:
+      type: force_torque_sensor_broadcaster/ForceTorqueSensorBroadcaster
+
+
+    ur_configuration_controller:
+      type: ur_controllers/URConfigurationController
+
+
+    tcp_pose_broadcaster:
+      type: pose_broadcaster/PoseBroadcaster
+
+
+    joint_trajectory_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+
+    forward_velocity_controller:
+      type: velocity_controllers/JointGroupVelocityController
+
+
+    forward_position_controller:
+      type: position_controllers/JointGroupPositionController
+
+
+    passthrough_trajectory_controller:
+      type: ur_controllers/PassthroughTrajectoryController
+
+
+    freedrive_mode_controller:
+      type: ur_controllers/FreedriveModeController
+
+
+    force_mode_controller:
+      type: ur_controllers/ForceModeController
+
+
+    tool_contact_controller:
+      type: ur_controllers/ToolContactController
+
+
+    gripper_controller:
+      type: position_controllers/GripperActionController
+
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+scaled_joint_trajectory_controller:
+  ros__parameters:
+    action_ns: follow_joint_trajectory
+    type: FollowJointTrajectory
+    default: true
+    joints:
+      - shoulder_pan_joint
+      - shoulder_lift_joint
+      - elbow_joint
+      - wrist_1_joint
+      - wrist_2_joint
+      - wrist_3_joint
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+io_and_status_controller:
+  ros__parameters:
+    joints:
+      []
+speed_scaling_state_broadcaster:
+  ros__parameters:
+    joints:
+      []
+force_torque_sensor_broadcaster:
+  ros__parameters:
+    joints:
+      []
+ur_configuration_controller:
+  ros__parameters:
+    joints:
+      []
+tcp_pose_broadcaster:
+  ros__parameters:
+    joints:
+      []
+joint_trajectory_controller:
+  ros__parameters:
+    action_ns: follow_joint_trajectory
+    type: FollowJointTrajectory
+    default: false
+    joints:
+      - shoulder_pan_joint
+      - shoulder_lift_joint
+      - elbow_joint
+      - wrist_1_joint
+      - wrist_2_joint
+      - wrist_3_joint
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+forward_velocity_controller:
+  ros__parameters:
+    joints:
+      - shoulder_pan_joint
+      - shoulder_lift_joint
+      - elbow_joint
+      - wrist_1_joint
+      - wrist_2_joint
+      - wrist_3_joint
+forward_position_controller:
+  ros__parameters:
+    joints:
+      - shoulder_pan_joint
+      - shoulder_lift_joint
+      - elbow_joint
+      - wrist_1_joint
+      - wrist_2_joint
+      - wrist_3_joint
+passthrough_trajectory_controller:
+  ros__parameters:
+    joints:
+      []
+freedrive_mode_controller:
+  ros__parameters:
+    joints:
+      []
+force_mode_controller:
+  ros__parameters:
+    joints:
+      []
+tool_contact_controller:
+  ros__parameters:
+    joints:
+      []
+gripper_controller:
+  ros__parameters:
+    joint: finger_joint
+
+    goal_tolerance: 0.01
+    stalled_velocity_threshold: 0.01
+    stall_timeout: 1.0
+    allow_stalled_at_goal: true

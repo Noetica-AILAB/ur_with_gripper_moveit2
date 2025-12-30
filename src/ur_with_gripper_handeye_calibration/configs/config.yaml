@@ -1,0 +1,24 @@
+/aruco_tf_node:
+  ros__parameters:
+    # --- 话题配置 ---
+    rgb_topic: "/camera/camera/color/image_raw"
+    vis_topic: "/camera/camera/color/aruco_visual"
+
+    # --- ArUco 配置 ---
+    marker_id: 0       
+    marker_size_mm: 95.6
+    
+    # --- 坐标系配置 ---
+    camera_frame: "camera_color_optical_frame"
+    marker_frame: "marker_frame"
+
+    # --- 相机内参 ---
+    intrinsics: [629.1376342773438, 0.0, 641.345947265625, 0.0, 628.1947021484375, 367.02874755859375, 0.0, 0.0, 1.0]
+    distortion: [-0.05973305553197861, 0.07582985609769821, 0.00015245213580783457, -0.0011309415567666292, -0.02433866448700428]
+
+  
+# 手眼变换发布节点
+/handeye_tf_publisher_node:
+  ros__parameters:
+    # 手眼标定文件
+    handeye_calib: "/home/ender/ur_with_gripper_moveit2/src/ur_with_gripper_handeye_calibration/configs/calibration/realsense_2_ur_calibration.yaml"

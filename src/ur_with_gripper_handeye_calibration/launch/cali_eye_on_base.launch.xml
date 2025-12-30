@@ -1,0 +1,28 @@
+<launch>
+  <include file="$(find-pkg-share easy_handeye2)/launch/calibrate.launch.py">
+    
+    <!-- 模式选择，此处是眼在手外 -->
+    <arg name="calibration_type" value="eye_on_base"/>
+
+    <!-- 该次标定结果名称 -->
+    <arg name="name" value="ur_grasp"/>
+
+    <!-- 指定规划组 -->
+    <arg name="move_group" value="ur_manipulator"/>
+    <!-- 规划组命名空间 -->
+    <arg name="move_group_namespace" value="/"/>
+
+    <!-- 机械臂底座坐标名称 -->
+    <arg name="robot_base_frame" value="base_link"/>
+    <!-- 机器人末端坐标 -->
+    <arg name="robot_effector_frame" value="tool0"/>
+
+    <!-- 相机坐标系 -->
+    <arg name="tracking_base_frame" value="camera_link"/>
+    <!-- ArUco码坐标系 -->
+    <arg name="tracking_marker_frame" value="marker_frame"/>
+
+    <!-- 是否让moveit自动移动机械臂 -->
+    <arg name="automatic_robot_movement" value="false" />
+  </include>
+</launch>

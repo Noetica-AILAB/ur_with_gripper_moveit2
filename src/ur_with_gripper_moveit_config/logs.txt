@@ -1,0 +1,266 @@
+[INFO] [static_transform_publisher-1]: process started with pid [122772]
+[INFO] [robot_state_publisher-2]: process started with pid [122774]
+[INFO] [move_group-3]: process started with pid [122776]
+[INFO] [rviz2-4]: process started with pid [122778]
+[INFO] [ros2_control_node-5]: process started with pid [122780]
+[INFO] [spawner-6]: process started with pid [122782]
+[INFO] [spawner-7]: process started with pid [122784]
+[INFO] [spawner-8]: process started with pid [122786]
+[static_transform_publisher-1] [INFO] [1766126677.371652106] [static_transform_publisher0]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-1] from 'world' to 'base_link'
+[robot_state_publisher-2] [INFO] [1766126677.376371480] [robot_state_publisher]: got segment base
+[robot_state_publisher-2] [INFO] [1766126677.376479225] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1766126677.376488620] [robot_state_publisher]: got segment base_link_inertia
+[robot_state_publisher-2] [INFO] [1766126677.376494459] [robot_state_publisher]: got segment flange
+[robot_state_publisher-2] [INFO] [1766126677.376499740] [robot_state_publisher]: got segment forearm_link
+[robot_state_publisher-2] [INFO] [1766126677.376504725] [robot_state_publisher]: got segment ft_frame
+[robot_state_publisher-2] [INFO] [1766126677.376509488] [robot_state_publisher]: got segment left_inner_finger
+[robot_state_publisher-2] [INFO] [1766126677.376514681] [robot_state_publisher]: got segment left_inner_finger_pad
+[robot_state_publisher-2] [INFO] [1766126677.376519826] [robot_state_publisher]: got segment left_inner_knuckle
+[robot_state_publisher-2] [INFO] [1766126677.376524807] [robot_state_publisher]: got segment left_outer_finger
+[robot_state_publisher-2] [INFO] [1766126677.376529528] [robot_state_publisher]: got segment left_outer_knuckle
+[robot_state_publisher-2] [INFO] [1766126677.376534929] [robot_state_publisher]: got segment right_inner_finger
+[robot_state_publisher-2] [INFO] [1766126677.376539595] [robot_state_publisher]: got segment right_inner_finger_pad
+[robot_state_publisher-2] [INFO] [1766126677.376544397] [robot_state_publisher]: got segment right_inner_knuckle
+[robot_state_publisher-2] [INFO] [1766126677.376549210] [robot_state_publisher]: got segment right_outer_finger
+[robot_state_publisher-2] [INFO] [1766126677.376553962] [robot_state_publisher]: got segment right_outer_knuckle
+[robot_state_publisher-2] [INFO] [1766126677.376558872] [robot_state_publisher]: got segment robotiq_140_base_link
+[robot_state_publisher-2] [INFO] [1766126677.376563957] [robot_state_publisher]: got segment robotiq_base_link
+[robot_state_publisher-2] [INFO] [1766126677.376568557] [robot_state_publisher]: got segment shoulder_link
+[robot_state_publisher-2] [INFO] [1766126677.376573265] [robot_state_publisher]: got segment tool0
+[robot_state_publisher-2] [INFO] [1766126677.376577918] [robot_state_publisher]: got segment upper_arm_link
+[robot_state_publisher-2] [INFO] [1766126677.376583053] [robot_state_publisher]: got segment world
+[robot_state_publisher-2] [INFO] [1766126677.376587767] [robot_state_publisher]: got segment wrist_1_link
+[robot_state_publisher-2] [INFO] [1766126677.376592306] [robot_state_publisher]: got segment wrist_2_link
+[robot_state_publisher-2] [INFO] [1766126677.376596805] [robot_state_publisher]: got segment wrist_3_link
+[ros2_control_node-5] [WARN] [1766126677.385722297] [controller_manager]: [Deprecated] Passing the robot description parameter directly to the control_manager node is deprecated. Use '~/robot_description' topic from 'robot_state_publisher' instead.
+[ros2_control_node-5] text not specified in the tf_prefix tag
+[ros2_control_node-5] [INFO] [1766126677.386366251] [resource_manager]: Loading hardware 'ur' 
+[ros2_control_node-5] [INFO] [1766126677.390270003] [resource_manager]: Initialize hardware 'ur' 
+[ros2_control_node-5] [INFO] [1766126677.390352594] [resource_manager]: Successful initialization of hardware 'ur'
+[ros2_control_node-5] [INFO] [1766126677.390530508] [resource_manager]: Loading hardware 'gripper' 
+[ros2_control_node-5] [INFO] [1766126677.391283180] [resource_manager]: Initialize hardware 'gripper' 
+[ros2_control_node-5] [INFO] [1766126677.391568273] [DefaultDriverFactory]: Reading slave_address...
+[ros2_control_node-5] [INFO] [1766126677.391575084] [DefaultDriverFactory]: slave_address: 9
+[ros2_control_node-5] [INFO] [1766126677.391578446] [DefaultDriverFactory]: Reading gripper_speed_multiplier...
+[ros2_control_node-5] [INFO] [1766126677.391587131] [DefaultDriverFactory]: gripper_speed_multiplier: 1.000000s
+[ros2_control_node-5] [INFO] [1766126677.391592169] [DefaultDriverFactory]: Reading gripper_force_multiplier...
+[ros2_control_node-5] [INFO] [1766126677.391595838] [DefaultDriverFactory]: gripper_force_multiplier: 0.500000s
+[ros2_control_node-5] [INFO] [1766126677.391602811] [DefaultSerialFactory]: Reading COM_port...
+[ros2_control_node-5] [INFO] [1766126677.391606806] [DefaultSerialFactory]: COM_port: /dev/ttyUSB0
+[ros2_control_node-5] [INFO] [1766126677.391609857] [DefaultSerialFactory]: Reading baudrate...
+[ros2_control_node-5] [INFO] [1766126677.391612715] [DefaultSerialFactory]: baudrate: 115200bps
+[ros2_control_node-5] [INFO] [1766126677.391615696] [DefaultSerialFactory]: Reading timeout...
+[ros2_control_node-5] [INFO] [1766126677.391618683] [DefaultSerialFactory]: timeout: 0.500000s
+[ros2_control_node-5] [INFO] [1766126677.391786169] [resource_manager]: Successful initialization of hardware 'gripper'
+[ros2_control_node-5] [INFO] [1766126677.391932398] [resource_manager]: Loading hardware 'FakeSystem' 
+[ros2_control_node-5] [INFO] [1766126677.392278679] [resource_manager]: Initialize hardware 'FakeSystem' 
+[ros2_control_node-5] [INFO] [1766126677.392340816] [resource_manager]: Successful initialization of hardware 'FakeSystem'
+[ros2_control_node-5] [INFO] [1766126677.392468158] [resource_manager]: 'configure' hardware 'FakeSystem' 
+[ros2_control_node-5] [INFO] [1766126677.392475381] [resource_manager]: Successful 'configure' of hardware 'FakeSystem'
+[ros2_control_node-5] [INFO] [1766126677.392482713] [resource_manager]: 'activate' hardware 'FakeSystem' 
+[ros2_control_node-5] [INFO] [1766126677.392488400] [resource_manager]: Successful 'activate' of hardware 'FakeSystem'
+[ros2_control_node-5] [INFO] [1766126677.392492217] [resource_manager]: 'configure' hardware 'gripper' 
+[ros2_control_node-5] [INFO] [1766126677.392819716] [resource_manager]: Successful 'configure' of hardware 'gripper'
+[ros2_control_node-5] [WARN] [1766126677.392826009] [resource_manager]: (hardware 'gripper'): 'finger_joint/position' state interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126677.392830069] [resource_manager]: (hardware 'gripper'): 'finger_joint/velocity' state interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126677.392833323] [resource_manager]: (hardware 'gripper'): 'finger_joint/position' command interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [INFO] [1766126677.392836880] [resource_manager]: 'activate' hardware 'gripper' 
+[ros2_control_node-5] [INFO] [1766126677.392842456] [DefaultDriver]: Deactivate...
+[move_group-3] [INFO] [1766126677.405411216] [moveit_rdf_loader.rdf_loader]: Loaded robot model in 0.00416216 seconds
+[move_group-3] [INFO] [1766126677.405466222] [moveit_robot_model.robot_model]: Loading robot model 'ur_with_gripper'...
+[ros2_control_node-5] [INFO] [1766126677.411231067] [DefaultDriver]: Activate...
+[move_group-3] [INFO] [1766126677.423842336] [moveit_kinematics_base.kinematics_base]: IK Using joint shoulder_link -6.28319 6.28319
+[move_group-3] [INFO] [1766126677.423864843] [moveit_kinematics_base.kinematics_base]: IK Using joint upper_arm_link -6.28319 6.28319
+[move_group-3] [INFO] [1766126677.423873855] [moveit_kinematics_base.kinematics_base]: IK Using joint forearm_link -3.14159 3.14159
+[move_group-3] [INFO] [1766126677.423878880] [moveit_kinematics_base.kinematics_base]: IK Using joint wrist_1_link -6.28319 6.28319
+[move_group-3] [INFO] [1766126677.423883371] [moveit_kinematics_base.kinematics_base]: IK Using joint wrist_2_link -6.28319 6.28319
+[move_group-3] [INFO] [1766126677.423888030] [moveit_kinematics_base.kinematics_base]: IK Using joint wrist_3_link -6.28319 6.28319
+[move_group-3] [INFO] [1766126677.423896626] [moveit_kinematics_base.kinematics_base]: Using solve type Distance
+[move_group-3] [INFO] [1766126677.461088552] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Publishing maintained planning scene on 'monitored_planning_scene'
+[move_group-3] [INFO] [1766126677.461225824] [moveit.ros_planning_interface.moveit_cpp]: Listening to 'joint_states' for joint states
+[move_group-3] [INFO] [1766126677.461705567] [moveit_ros.current_state_monitor]: Listening to joint states on topic 'joint_states'
+[move_group-3] [INFO] [1766126677.462041355] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Listening to '/attached_collision_object' for attached collision objects
+[move_group-3] [INFO] [1766126677.462056222] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Starting planning scene monitor
+[move_group-3] [INFO] [1766126677.462245110] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Listening to '/planning_scene'
+[move_group-3] [INFO] [1766126677.462255849] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Starting world geometry update monitor for collision objects, attached objects, octomap updates.
+[move_group-3] [INFO] [1766126677.462462246] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Listening to 'collision_object'
+[move_group-3] [INFO] [1766126677.462670465] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Listening to 'planning_scene_world' for planning scene world geometry
+[move_group-3] [WARN] [1766126677.462873460] [moveit.ros.occupancy_map_monitor.middleware_handle]: Resolution not specified for Octomap. Assuming resolution = 0.1 instead
+[move_group-3] [ERROR] [1766126677.462887636] [moveit.ros.occupancy_map_monitor.middleware_handle]: No 3D sensor plugin(s) defined for octomap updates
+[move_group-3] [INFO] [1766126677.465762325] [moveit.ros_planning_interface.moveit_cpp]: Loading planning pipeline 'pilz_industrial_motion_planner'
+[move_group-3] [INFO] [1766126677.467782264] [moveit.pilz_industrial_motion_planner.joint_limits_aggregator]: Reading limits from namespace robot_description_planning
+[move_group-3] [INFO] [1766126677.471579150] [moveit.pilz_industrial_motion_planner]: Available plugins: pilz_industrial_motion_planner/PlanningContextLoaderCIRC pilz_industrial_motion_planner/PlanningContextLoaderLIN pilz_industrial_motion_planner/PlanningContextLoaderPTP 
+[move_group-3] [INFO] [1766126677.471592724] [moveit.pilz_industrial_motion_planner]: About to load: pilz_industrial_motion_planner/PlanningContextLoaderCIRC
+[move_group-3] [INFO] [1766126677.472629688] [moveit.pilz_industrial_motion_planner]: Registered Algorithm [CIRC]
+[move_group-3] [INFO] [1766126677.472642127] [moveit.pilz_industrial_motion_planner]: About to load: pilz_industrial_motion_planner/PlanningContextLoaderLIN
+[move_group-3] [INFO] [1766126677.473496344] [moveit.pilz_industrial_motion_planner]: Registered Algorithm [LIN]
+[move_group-3] [INFO] [1766126677.473508709] [moveit.pilz_industrial_motion_planner]: About to load: pilz_industrial_motion_planner/PlanningContextLoaderPTP
+[move_group-3] [INFO] [1766126677.474372051] [moveit.pilz_industrial_motion_planner]: Registered Algorithm [PTP]
+[move_group-3] [INFO] [1766126677.474388302] [moveit.ros_planning.planning_pipeline]: Using planning interface 'Pilz Industrial Motion Planner'
+[move_group-3] [INFO] [1766126677.476691403] [moveit.ros_planning_interface.moveit_cpp]: Loading planning pipeline 'chomp'
+[move_group-3] [INFO] [1766126677.481351335] [moveit.ros_planning.planning_pipeline]: Using planning interface 'CHOMP'
+[move_group-3] [INFO] [1766126677.484973420] [moveit_ros.add_time_optimal_parameterization]: Param 'chomp.path_tolerance' was not set. Using default value: 0.100000
+[move_group-3] [INFO] [1766126677.484995760] [moveit_ros.add_time_optimal_parameterization]: Param 'chomp.resample_dt' was not set. Using default value: 0.100000
+[move_group-3] [INFO] [1766126677.485004455] [moveit_ros.add_time_optimal_parameterization]: Param 'chomp.min_angle_change' was not set. Using default value: 0.001000
+[move_group-3] [INFO] [1766126677.485057182] [moveit_ros.fix_workspace_bounds]: Param 'chomp.default_workspace_bounds' was not set. Using default value: 10.000000
+[move_group-3] [INFO] [1766126677.485084012] [moveit_ros.fix_start_state_bounds]: Param 'chomp.start_state_max_bounds_error' was set to 0.100000
+[move_group-3] [INFO] [1766126677.485092474] [moveit_ros.fix_start_state_bounds]: Param 'chomp.start_state_max_dt' was not set. Using default value: 0.500000
+[move_group-3] [INFO] [1766126677.485111719] [moveit_ros.fix_start_state_collision]: Param 'chomp.start_state_max_dt' was not set. Using default value: 0.500000
+[move_group-3] [INFO] [1766126677.485120783] [moveit_ros.fix_start_state_collision]: Param 'chomp.jiggle_fraction' was set to 0.050000
+[move_group-3] [INFO] [1766126677.485129064] [moveit_ros.fix_start_state_collision]: Param 'chomp.max_sampling_attempts' was not set. Using default value: 100
+[move_group-3] [INFO] [1766126677.485148634] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Add Time Optimal Parameterization'
+[move_group-3] [INFO] [1766126677.485155801] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Resolve constraint frames to robot links'
+[move_group-3] [INFO] [1766126677.485161099] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Workspace Bounds'
+[move_group-3] [INFO] [1766126677.485167468] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State Bounds'
+[move_group-3] [INFO] [1766126677.485172759] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State In Collision'
+[move_group-3] [INFO] [1766126677.485190011] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State Path Constraints'
+[move_group-3] [INFO] [1766126677.485994817] [moveit.ros_planning_interface.moveit_cpp]: Loading planning pipeline 'ompl'
+[move_group-3] [INFO] [1766126677.501128874] [moveit.ros_planning.planning_pipeline]: Using planning interface 'OMPL'
+[move_group-3] [INFO] [1766126677.502909453] [moveit_ros.add_time_optimal_parameterization]: Param 'ompl.path_tolerance' was not set. Using default value: 0.100000
+[move_group-3] [INFO] [1766126677.502926668] [moveit_ros.add_time_optimal_parameterization]: Param 'ompl.resample_dt' was not set. Using default value: 0.100000
+[move_group-3] [INFO] [1766126677.502934358] [moveit_ros.add_time_optimal_parameterization]: Param 'ompl.min_angle_change' was not set. Using default value: 0.001000
+[move_group-3] [INFO] [1766126677.502966696] [moveit_ros.fix_workspace_bounds]: Param 'ompl.default_workspace_bounds' was not set. Using default value: 10.000000
+[move_group-3] [INFO] [1766126677.502988248] [moveit_ros.fix_start_state_bounds]: Param 'ompl.start_state_max_bounds_error' was set to 0.100000
+[move_group-3] [INFO] [1766126677.502995905] [moveit_ros.fix_start_state_bounds]: Param 'ompl.start_state_max_dt' was not set. Using default value: 0.500000
+[move_group-3] [INFO] [1766126677.503031402] [moveit_ros.fix_start_state_collision]: Param 'ompl.start_state_max_dt' was not set. Using default value: 0.500000
+[move_group-3] [INFO] [1766126677.503039277] [moveit_ros.fix_start_state_collision]: Param 'ompl.jiggle_fraction' was set to 0.050000
+[move_group-3] [INFO] [1766126677.503045695] [moveit_ros.fix_start_state_collision]: Param 'ompl.max_sampling_attempts' was not set. Using default value: 100
+[move_group-3] [INFO] [1766126677.503064169] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Add Time Optimal Parameterization'
+[move_group-3] [INFO] [1766126677.503070524] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Resolve constraint frames to robot links'
+[move_group-3] [INFO] [1766126677.503075563] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Workspace Bounds'
+[move_group-3] [INFO] [1766126677.503080807] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State Bounds'
+[move_group-3] [INFO] [1766126677.503108740] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State In Collision'
+[move_group-3] [INFO] [1766126677.503114060] [moveit.ros_planning.planning_pipeline]: Using planning request adapter 'Fix Start State Path Constraints'
+[move_group-3] [INFO] [1766126677.548864621] [moveit.plugins.moveit_simple_controller_manager]: Added FollowJointTrajectory controller for scaled_joint_trajectory_controller
+[move_group-3] [INFO] [1766126677.548919973] [moveit.plugins.moveit_simple_controller_manager]: Max effort set to 0.0
+[move_group-3] [INFO] [1766126677.554633739] [moveit.plugins.moveit_simple_controller_manager]: Added GripperCommand controller for gripper_controller
+[move_group-3] [INFO] [1766126677.554831143] [moveit.plugins.moveit_simple_controller_manager]: Returned 2 controllers in list
+[move_group-3] [INFO] [1766126677.554871198] [moveit.plugins.moveit_simple_controller_manager]: Returned 2 controllers in list
+[move_group-3] [INFO] [1766126677.556443934] [moveit_ros.trajectory_execution_manager]: Trajectory execution is managing controllers
+[move_group-3] [INFO] [1766126677.556467563] [move_group.move_group]: MoveGroup debug mode is ON
+[move_group-3] [INFO] [1766126677.581359057] [move_group.move_group]: 
+[move_group-3] 
+[move_group-3] ********************************************************
+[move_group-3] * MoveGroup using: 
+[move_group-3] *     - ApplyPlanningSceneService
+[move_group-3] *     - ClearOctomapService
+[move_group-3] *     - CartesianPathService
+[move_group-3] *     - ExecuteTrajectoryAction
+[move_group-3] *     - GetPlanningSceneService
+[move_group-3] *     - KinematicsService
+[move_group-3] *     - MoveAction
+[move_group-3] *     - MotionPlanService
+[move_group-3] *     - QueryPlannersService
+[move_group-3] *     - StateValidationService
+[move_group-3] ********************************************************
+[move_group-3] 
+[move_group-3] [INFO] [1766126677.585313998] [moveit_move_group_capabilities_base.move_group_context]: MoveGroup context using planning plugin ompl_interface/OMPLPlanner
+[move_group-3] [INFO] [1766126677.585336259] [moveit_move_group_capabilities_base.move_group_context]: MoveGroup context initialization complete
+[move_group-3] Loading 'move_group/ApplyPlanningSceneService'...
+[move_group-3] Loading 'move_group/ClearOctomapService'...
+[move_group-3] Loading 'move_group/MoveGroupCartesianPathService'...
+[move_group-3] Loading 'move_group/MoveGroupExecuteTrajectoryAction'...
+[move_group-3] Loading 'move_group/MoveGroupGetPlanningSceneService'...
+[move_group-3] Loading 'move_group/MoveGroupKinematicsService'...
+[move_group-3] Loading 'move_group/MoveGroupMoveAction'...
+[move_group-3] Loading 'move_group/MoveGroupPlanService'...
+[move_group-3] Loading 'move_group/MoveGroupQueryPlannersService'...
+[move_group-3] Loading 'move_group/MoveGroupStateValidationService'...
+[move_group-3] 
+[move_group-3] You can start planning now!
+[move_group-3] 
+[spawner-7] [INFO] [1766126677.759672228] [spawner_gripper_controller]: waiting for service /controller_manager/list_controllers to become available...
+[spawner-8] [INFO] [1766126677.767626416] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+[spawner-6] [INFO] [1766126677.768678469] [spawner_scaled_joint_trajectory_controller]: waiting for service /controller_manager/list_controllers to become available...
+[rviz2-4] [INFO] [1766126678.051500693] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-4] [INFO] [1766126678.051582623] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[rviz2-4] [INFO] [1766126678.076299334] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-4] Warning: class_loader.impl: SEVERE WARNING!!! A namespace collision has occurred with plugin factory for class rviz_default_plugins::displays::InteractiveMarkerDisplay. New factory will OVERWRITE existing one. This situation occurs when libraries containing plugins are directly linked against an executable (the one running right now generating this message). Please separate plugins out into their own library or just don't link against the library and use either class_loader::ClassLoader/MultiLibraryClassLoader to open.
+[rviz2-4]          at line 253 in /opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp
+[ros2_control_node-5] [INFO] [1766126679.459965880] [RobotiqGripperHardwareInterface]: Robotiq Gripper successfully activated!
+[ros2_control_node-5] [INFO] [1766126679.460054133] [resource_manager]: Successful 'activate' of hardware 'gripper'
+[ros2_control_node-5] [INFO] [1766126679.460085007] [resource_manager]: 'configure' hardware 'ur' 
+[ros2_control_node-5] [INFO] [1766126679.460117059] [URPositionHardwareInterface]: Starting ...please wait...
+[ros2_control_node-5] [INFO] [1766126679.460166778] [URPositionHardwareInterface]: Initializing driver...
+[ros2_control_node-5] [WARN] [1766126679.461112154] [UR_Client_Library:]: Your system/user seems not to be setup for FIFO scheduling. We recommend using a lowlatency kernel with FIFO scheduling. See https://docs.universal-robots.com/Universal_Robots_ROS_Documentation/doc/ur_client_library/doc/real_time.html for details.
+[ros2_control_node-5] [INFO] [1766126679.653652394] [UR_Client_Library:]: Negotiated RTDE protocol version to 2.
+[ros2_control_node-5] [INFO] [1766126679.654006598] [UR_Client_Library:]: Setting up RTDE communication with frequency 125.000000
+[ros2_control_node-5] [INFO] [1766126680.671764852] [UR_Client_Library:]: Starting primary client pipeline
+[ros2_control_node-5] [INFO] [1766126680.792582646] [URPositionHardwareInterface]: Calibration checksum: 'calib_11639885791063677938'.
+[ros2_control_node-5] [INFO] [1766126680.792623051] [URPositionHardwareInterface]: Calibration checked successfully.
+[ros2_control_node-5] [INFO] [1766126680.792671902] [URPositionHardwareInterface]: System successfully started!
+[ros2_control_node-5] [INFO] [1766126680.792712087] [resource_manager]: Successful 'configure' of hardware 'ur'
+[ros2_control_node-5] [WARN] [1766126680.792719130] [resource_manager]: (hardware 'ur'): 'shoulder_pan_joint/position' state interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792723171] [resource_manager]: (hardware 'ur'): 'shoulder_pan_joint/velocity' state interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792727170] [resource_manager]: (hardware 'ur'): 'shoulder_lift_joint/position' state interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792730254] [resource_manager]: (hardware 'ur'): 'shoulder_lift_joint/velocity' state interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792732699] [resource_manager]: (hardware 'ur'): 'elbow_joint/position' state interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792735255] [resource_manager]: (hardware 'ur'): 'elbow_joint/velocity' state interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792737985] [resource_manager]: (hardware 'ur'): 'wrist_1_joint/position' state interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792740535] [resource_manager]: (hardware 'ur'): 'wrist_1_joint/velocity' state interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792743110] [resource_manager]: (hardware 'ur'): 'wrist_2_joint/position' state interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792745333] [resource_manager]: (hardware 'ur'): 'wrist_2_joint/velocity' state interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792750304] [resource_manager]: (hardware 'ur'): 'wrist_3_joint/position' state interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792752940] [resource_manager]: (hardware 'ur'): 'wrist_3_joint/velocity' state interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792773159] [resource_manager]: (hardware 'ur'): 'shoulder_pan_joint/position' command interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792776316] [resource_manager]: (hardware 'ur'): 'shoulder_lift_joint/position' command interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792779123] [resource_manager]: (hardware 'ur'): 'elbow_joint/position' command interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792781665] [resource_manager]: (hardware 'ur'): 'wrist_1_joint/position' command interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792784427] [resource_manager]: (hardware 'ur'): 'wrist_2_joint/position' command interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [WARN] [1766126680.792786971] [resource_manager]: (hardware 'ur'): 'wrist_3_joint/position' command interface already in available list. This can happen due to multiple calls to 'configure'
+[ros2_control_node-5] [INFO] [1766126680.792809256] [resource_manager]: 'activate' hardware 'ur' 
+[ros2_control_node-5] [INFO] [1766126680.792814025] [URPositionHardwareInterface]: Activating HW interface
+[ros2_control_node-5] [INFO] [1766126680.792832995] [resource_manager]: Successful 'activate' of hardware 'ur'
+[ros2_control_node-5] [INFO] [1766126680.798921799] [controller_manager]: update rate is 500 Hz
+[ros2_control_node-5] [INFO] [1766126680.798956072] [controller_manager]: Spawning controller_manager RT thread with scheduler priority: 50
+[ros2_control_node-5] [WARN] [1766126680.799261637] [controller_manager]: No real-time kernel detected on this system. See [https://control.ros.org/master/doc/ros2_control/controller_manager/doc/userdoc.html] for details on how to enable realtime scheduling.
+[ros2_control_node-5] [WARN] [1766126680.799744662] [UR_Client_Library:]: Your system/user seems not to be setup for FIFO scheduling. We recommend using a lowlatency kernel with FIFO scheduling. See https://docs.universal-robots.com/Universal_Robots_ROS_Documentation/doc/ur_client_library/doc/real_time.html for details.
+[ros2_control_node-5] [INFO] [1766126681.020087022] [controller_manager]: Loading controller 'gripper_controller'
+[spawner-7] [INFO] [1766126681.036475258] [spawner_gripper_controller]: Loaded gripper_controller
+[ros2_control_node-5] [INFO] [1766126681.037972168] [controller_manager]: Loading controller 'scaled_joint_trajectory_controller'
+[ros2_control_node-5] [INFO] [1766126681.050173623] [scaled_joint_trajectory_controller]: Using scaling state from the hardware from interface speed_scaling/speed_scaling_factor.
+[ros2_control_node-5] [WARN] [1766126681.053966104] [scaled_joint_trajectory_controller]: [Deprecated]: "allow_nonzero_velocity_at_trajectory_end" is set to true. The default behavior will change to false.
+[ros2_control_node-5] [INFO] [1766126681.055639176] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[spawner-6] [INFO] [1766126681.056660957] [spawner_scaled_joint_trajectory_controller]: Loaded scaled_joint_trajectory_controller
+[ros2_control_node-5] [INFO] [1766126681.063715900] [controller_manager]: Configuring controller 'gripper_controller'
+[ros2_control_node-5] [INFO] [1766126681.063805326] [gripper_controller]: Action status changes will be monitored at 20.000000 Hz.
+[spawner-8] [INFO] [1766126681.064732035] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[ros2_control_node-5] [INFO] [1766126681.065835105] [controller_manager]: Configuring controller 'scaled_joint_trajectory_controller'
+[ros2_control_node-5] [INFO] [1766126681.066001561] [scaled_joint_trajectory_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[ros2_control_node-5] [INFO] [1766126681.066025743] [scaled_joint_trajectory_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[ros2_control_node-5] [INFO] [1766126681.066055151] [scaled_joint_trajectory_controller]: Using 'splines' interpolation method.
+[ros2_control_node-5] [INFO] [1766126681.067711399] [scaled_joint_trajectory_controller]: Controller state will be published at 50.00 Hz.
+[ros2_control_node-5] [INFO] [1766126681.070825130] [scaled_joint_trajectory_controller]: Action status changes will be monitored at 20.00 Hz.
+[ros2_control_node-5] [INFO] [1766126681.076117699] [controller_manager]: Configuring controller 'joint_state_broadcaster'
+[ros2_control_node-5] [INFO] [1766126681.076184102] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[spawner-7] [INFO] [1766126681.086938498] [spawner_gripper_controller]: Configured and activated gripper_controller
+[spawner-6] [INFO] [1766126681.090446332] [spawner_scaled_joint_trajectory_controller]: Configured and activated scaled_joint_trajectory_controller
+[spawner-8] [INFO] [1766126681.094555687] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[rviz2-4] [ERROR] [1766126681.172504449] [moveit_ros_visualization.motion_planning_frame]: Action server: /recognize_objects not available
+[rviz2-4] [INFO] [1766126681.187192201] [moveit_ros_visualization.motion_planning_frame]: MoveGroup namespace changed: / -> . Reloading params.
+[INFO] [spawner-7]: process has finished cleanly [pid 122784]
+[INFO] [spawner-6]: process has finished cleanly [pid 122782]
+[INFO] [spawner-8]: process has finished cleanly [pid 122786]
+[rviz2-4] [INFO] [1766126681.274215444] [moveit_rdf_loader.rdf_loader]: Loaded robot model in 0.0500743 seconds
+[rviz2-4] [INFO] [1766126681.274270871] [moveit_robot_model.robot_model]: Loading robot model 'ur_with_gripper'...
+[rviz2-4] [INFO] [1766126681.295688370] [moveit_kinematics_base.kinematics_base]: IK Using joint shoulder_link -6.28319 6.28319
+[rviz2-4] [INFO] [1766126681.295716828] [moveit_kinematics_base.kinematics_base]: IK Using joint upper_arm_link -6.28319 6.28319
+[rviz2-4] [INFO] [1766126681.295740067] [moveit_kinematics_base.kinematics_base]: IK Using joint forearm_link -3.14159 3.14159
+[rviz2-4] [INFO] [1766126681.295745880] [moveit_kinematics_base.kinematics_base]: IK Using joint wrist_1_link -6.28319 6.28319
+[rviz2-4] [INFO] [1766126681.295751794] [moveit_kinematics_base.kinematics_base]: IK Using joint wrist_2_link -6.28319 6.28319
+[rviz2-4] [INFO] [1766126681.295759248] [moveit_kinematics_base.kinematics_base]: IK Using joint wrist_3_link -6.28319 6.28319
+[rviz2-4] [INFO] [1766126681.295773715] [moveit_kinematics_base.kinematics_base]: Using solve type Distance
+[rviz2-4] [INFO] [1766126681.351989461] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Starting planning scene monitor
+[rviz2-4] [INFO] [1766126681.352830998] [moveit_ros.planning_scene_monitor.planning_scene_monitor]: Listening to '/monitored_planning_scene'
+[rviz2-4] [INFO] [1766126681.560513200] [interactive_marker_display_100265821826272]: Connected on namespace: /rviz_moveit_motion_planning_display/robot_interaction_interactive_marker_topic
+[rviz2-4] [INFO] [1766126681.567102760] [moveit_ros_robot_interaction.robot_interaction]: No active joints or end effectors found for group 'gripper'. Make sure that kinematics.yaml is loaded in this node's namespace.
+[rviz2-4] [INFO] [1766126681.567689573] [moveit_ros_robot_interaction.robot_interaction]: No active joints or end effectors found for group 'gripper'. Make sure that kinematics.yaml is loaded in this node's namespace.
+[rviz2-4] [INFO] [1766126681.573987993] [moveit_ros_visualization.motion_planning_frame]: group gripper
+[rviz2-4] [INFO] [1766126681.574007410] [moveit_ros_visualization.motion_planning_frame]: Constructing new MoveGroup connection for group 'gripper' in namespace ''
+[rviz2-4] [INFO] [1766126681.582579851] [move_group_interface]: Ready to take commands for planning group gripper.
+[rviz2-4] [INFO] [1766126681.583148706] [moveit_ros_visualization.motion_planning_frame]: group gripper
+[rviz2-4] [INFO] [1766126681.586279680] [interactive_marker_display_100265821826272]: Sending request for interactive markers
+[rviz2-4] [INFO] [1766126681.620286917] [interactive_marker_display_100265821826272]: Service response received for initialization
